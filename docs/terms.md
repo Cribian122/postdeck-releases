@@ -1,6 +1,6 @@
 # PostDeck Terms of Use
 
-Effective date: November 21, 2026
+Effective date: December 12, 2026
 
 These terms are for PostDeck, the Windows app that Cribian makes. When you install or use PostDeck, you agree to these terms.
 
@@ -56,4 +56,4 @@ When these terms change, the effective date changes. The What's new window in Po
 
 ## Contact
 
-In PostDeck, open **Report a problem**.
+In PostDeck, open **Settings** → **Report a problem**.
