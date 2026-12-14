@@ -1,6 +1,6 @@
 # PostDeck Terms of Use
 
-Effective date: December 12, 2026
+Effective date: December 14, 2026
 
 These terms are for PostDeck, the Windows app that Cribian makes. When you install or use PostDeck, you agree to these terms.
 
@@ -32,7 +32,7 @@ These terms are for PostDeck, the Windows app that Cribian makes. When you insta
 
 - Studio is built on OpenShorts by mutonby, under the MIT license: https://github.com/mutonby/openshorts
 - **Set up Studio** downloads uv, Python, ffmpeg and Python packages. Each has its own license. The ffmpeg build from GyanD is under the GNU GPL version 3.
-- The sound effects in PostDeck are from Kenney and simkiott on Freesound, under CC0.
+- The sound effects in PostDeck are from Kenney, from simkiott, ludvique and dland on Freesound, and from the audio generators in ffmpeg. The sound effects from Kenney and Freesound are under CC0.
 
 ## Updates
 
